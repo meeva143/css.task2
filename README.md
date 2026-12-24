@@ -1,2 +1,2 @@
-# css.task2_part1
+# css.task2
 17.10.2026
