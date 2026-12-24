@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Baku Coffee House</title>
+<style>
+body {
+  margin: 0;
+  background-color: linen;
+  color: saddlebrown;
+}
+header {
+  background-color: saddlebrown;
+  color: white;
+  text-align: center;
+  padding: 20px 20px 18px;
+}
+header h1 .logo{
+  height: 50px;
+  vertical-align: middle;
+  margin-right: 10px;
+  border-radius: 10px;
+}
+header h1 {
+  font-family: "Courgette", cursive;
+  font-size: 56px;
+  margin: 0;
+}
+header h1 i {
+  color: orange;
+  margin-right: 10px;
+  font-size: 48px;
+}
+header p {
+  font-size: 20px;
+  color: tan;
+  margin: 5px 0 0;
+}
+.container {
+  background-color: white;
+  border: 1px solid lightgray;
+  margin: 32px auto;
+  padding: 25px 27px;
+  width: 1090px;
+}
+h2 {
+  font-weight: bold;
+  font-size: 26px;
+  border-left: 6px solid orange;
+  padding-left: 12px;
+  margin: 10px 0 25px;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+.card {
+  background-color: cornsilk;
+  border: 1px solid wheat;
+  padding: 15px 17px;
+  width: 200px;
+}
+.card small {
+  display: block;
+  font-size: 13px;
+  color: rosybrown;
+  margin-bottom: 12px;
+}
+.card p {
+  font-size: 24px;
+  line-height: 1.4;
+  margin: 0;
+}
+.times   { font-family: "Times New Roman", serif; }
+.arial   { font-family: Arial, sans-serif; }
+.courier { font-family: "Courier New", monospace; }
+.audio   { font-family: "Audiowide", cursive; font-weight: bold; }
+.styles p {
+  font-size: 21px;
+  margin: 0 0 14px;
+}
+.normal { font-style: normal; }
+.italic { font-style: italic; }
+.bold   { font-weight: bold; }
+.caps   { font-variant: small-caps; }
+.menu {
+  padding: 0;
+  margin: 0;
+  max-width: 536px;
+}
+.menu li {
+  display: flex;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px dashed darkgray;
+  font-size: 23px;
+  letter-spacing: 0.5px;
+}
+.menu li img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 20px;
+}
+.menu li span {
+  flex: 1;
+}
+.menu li b {
+  font-size: 18px;
+  color: chocolate;
+  margin-right: 60px;
+}
+.contact p {
+  font-size: 18px;
+  margin: 0 0 18px;
+  display: flex;
+  align-items: center;
+}
+.contact p img {
+  width: 28px;
+  height: 28px;
+  object-fit: cover;
+  margin-right: 14px;
+}
+.social {
+  display: flex;
+  gap: 16px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+.social a img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1><img src="https://play-lh.googleusercontent.com/jLF5bjOgqGdpqx6h7UDY32QzzOAirP7qLElsb9P_XliEjGAFW46l8U6Sp4VYauWuOuavWvKVqdImOWRSRWBi4w" class="logo">Baku Coffee House</h1>
+<p>Fresh coffee every morning since 2010</p>
+</header>
+<div class="container">
+<h2>Part 1-Font Families</h2>
+<div class="cards">
+<div class="card times">
+<small>"Times New Roman", serif</small>
+<p>Fresh coffee every morning</p></div>
+<div class="card arial">
+<small>Arial, sans-serif</small>
+<p>Fresh coffee every morning</p></div>
+<div class="card courier">
+<small>"Courier New", monospace</small>
+<p>Fresh coffee every morning</p></div>
+<div class="card audio">
+<small style="font-weight:normal;">Audiowide (Google Font)</small>
+<p>Fresh coffee every morning</p></div></div>
+<h2>Font Style, Weight &amp; Variant</h2>
+<div class="styles">
+<p class="normal">font-style: normal — Espresso</p>
+<p class="italic">font-style: italic — Espresso</p>
+<p class="bold">font-weight: bold — Espresso</p>
+<p class="caps">font-variant: small-caps — Espresso</p></div>
+</div>
+<div class="container">
+<h2>Part 2 — Our Menu</h2>
+<ul class="menu">
+<li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyrer0e54ZqJPuZfCyzQoWMjHRrTNl0bLj1qc4JuWhCg&s=10"><span>Cappuccino</span><b>4.50 ₼</b></li>
+<li><img src="https://previews.123rf.com/images/keltmd/keltmd1803/keltmd180300442/97331924-black-tea-cup-icon-outline-black-tea-cup-vector-icon-for-web-design-isolated-on-white-background.jpg"><span>Azerbaijani Tea</span><b>3.00 ₼</b></li>
+<li><img src="https://img.magnific.com/premium-vector/slice-basque-burnt-cheesecake-illustration-logo_499212-1969.jpg"><span>Cheesecake</span><b>6.00 ₼</b></li>
+<li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0EjwcXFWHMDb6W-ErQdbs3mFaSX46XFLtYIe0k8Hf9w&s=10"><span>Ice Cream</span><b>3.50 ₼</b></li>
+</ul></div>
+<div class="container">
+<h2>Part 3 — Contact Us</h2>
+<div class="contact">
+<p><img src="https://i.pinimg.com/736x/a1/4f/28/a14f28d60c9e95a468bc379a787783cf.jpg">28 Nizami Street, Baku</p>
+<p><img src="https://img.magnific.com/premium-vector/yellow-phone-icon-with-white-background_36900-1222.jpg">+994 12 555 12 12</p>
+<p><img src="https://www.pngitem.com/pimgs/m/192-1924109_email-icon-png-transparent-png-download.png">hello@bakucoffee.az</p>
+<p><img src="https://img.magnific.com/free-photo/clock-front-side-with-white-background_187299-39818.jpg?semt=ais_hybrid&w=740&q=80">Every day 08:00 – 22:00</p>
+</div>
+<div class="social">
+<a href="#"><img src="https://banner2.cleanpng.com/20180701/uxy/kisspng-the-writing-room-social-media-computer-icons-faceb-fondue-chocolate-5b3957cec404f2.8506458115304846868029.jpg"></a>
+<a href="#"><img src="https://cdn.iconscout.com/icon/free/png-256/free-instagram-logo-icon-svg-download-png-916920.png?f=webp"></a>
+<a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsnKAoUIBQ1ICGNOMSvJIDuQPfLbtl4UGa0fSC6kg1R9WmvCt03p6QnZVc&s=10"></a>
+<a href="#"><img src="https://i.pinimg.com/736x/f1/bb/3d/f1bb3d29ff198888e47c56816ba11e39.jpg"></a>
+</div></div>
+</body>
+</html>
